@@ -19,7 +19,7 @@ To set up the Data Professionals Survey Analytics project locally:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/vinitudais/Professionals-Survery-Analytics.git
+git clone https://github.com/vinitudasi/Professionals-Survery-Analytics.git
 ```
 
 ### 2. Navigate to the project directory
